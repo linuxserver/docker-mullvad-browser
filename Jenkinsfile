@@ -30,7 +30,7 @@ pipeline {
     DEV_DOCKERHUB_IMAGE = 'lsiodev/mullvad-browser'
     PR_DOCKERHUB_IMAGE = 'lspipepr/mullvad-browser'
     DIST_IMAGE = 'ubuntu'
-    MULTIARCH = 'false'
+    MULTIARCH = 'true'
     CI = 'true'
     CI_WEB = 'true'
     CI_PORT = '3001'
